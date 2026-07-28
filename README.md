@@ -1,4 +1,4 @@
-# LLM-as-Judge Evaluation Pipeline (Gemini-only)
+# LLM-as-Judge Evaluation Pipeline
 
 An automated pipeline that scores/compares LLM outputs using Gemini as the
 judge, with explicit code-level mitigations for the five classic judge biases.
