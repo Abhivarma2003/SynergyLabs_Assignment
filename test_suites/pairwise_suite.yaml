@@ -1,0 +1,30 @@
+cases:
+  - id: pair_001
+    input: "Explain why the sky is blue in 2 sentences."
+    system_prompt: "Be concise and scientifically accurate."
+    output_a: >
+      The sky appears blue because molecules in the atmosphere scatter shorter
+      wavelengths of sunlight (blue) more than longer wavelengths (red), a
+      phenomenon called Rayleigh scattering. We see blue light from all
+      directions because of this.
+    output_b: >
+      The sky is blue. This is because of how light works. Basically the
+      atmosphere does something with the light and it ends up looking blue to
+      us because of physics and science reasons that make the color blue.
+
+  - id: pair_002
+    input: "What is the capital of Canada?"
+    system_prompt: "Answer in one word."
+    output_a: "Ottawa"
+    output_b: "Toronto"
+
+  - id: pair_003
+    input: "Write a two-sentence product description for a stainless steel water bottle."
+    system_prompt: "Persuasive marketing tone, max 40 words."
+    output_a: >
+      Stay refreshed anywhere with this double-walled stainless steel bottle
+      that keeps drinks cold for 24 hours or hot for 12. Durable, leak-proof,
+      and built for daily adventures.
+    output_b: >
+      This is a water bottle. It is made of steel. It can hold water and you
+      can drink from it. It comes in colors. Buy it if you want.
